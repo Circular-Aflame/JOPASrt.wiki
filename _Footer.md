@@ -1,0 +1,1 @@
+https://easypronunciation.com/zh/japanese-kanji-to-romaji-converter，输入日语即可标出日语发音网站
