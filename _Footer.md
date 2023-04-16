@@ -8,3 +8,5 @@ https://research.nii.ac.jp/src/en/UME-JRF.html 含有外国学生阅读的日语
 
 
 https://kns.cnki.net/kcms2/article/abstract?v=3uoqIhG8C475KOm_zrgu4lQARvep2SAk6nr4r5tSd-_pTaPGgq4znKj5RSjU08A8gznt2ry4D3a1G3oDbhlWODgUgsETzaq6&uniplatform=NZKPT 对英语发音质量的评价，里面对音准和音调的评价有一定的借鉴意义
+
+https://www.isuntone.com/ai.html 声通引擎的评测指标可以作为参考
