@@ -11,7 +11,7 @@ https://research.nii.ac.jp/src/en/UME-JRF.html 含有外国学生阅读的日语
 # 模型论文
 https://kns.cnki.net/kcms2/article/abstract?v=3uoqIhG8C475KOm_zrgu4lQARvep2SAk6nr4r5tSd-_pTaPGgq4znKj5RSjU08A8gznt2ry4D3a1G3oDbhlWODgUgsETzaq6&uniplatform=NZKPT 对英语发音质量的评价，里面对音准和音调的评价有一定的借鉴意义
 
-https://kns.cnki.net/kcms2/article/abstract?v=sUjTZS0WmEgMdb8g5QYDRP4dA8wYJlKjicwz4xaWbwArUXd7I_hGa36bd3O0R-bUyjeCy1bvZ6sdNm496dCXxSirtyz_KxpWAi1QHmDtLLKbyD2vl6ffF0pJKuL-C-PnUkGKalMcGzLE1uASGHtMN8SGbzrRkVNd&uniplatform=NZKPT 开放式评分系统
+https://kns.cnki.net/kcms2/article/abstract?v=sUjTZS0WmEgMdb8g5QYDRP4dA8wYJlKjicwz4xaWbwArUXd7I_hGa36bd3O0R-bUyjeCy1bvZ6sdNm496dCXxSirtyz_KxpWAi1QHmDtLLKbyD2vl6ffF0pJKuL-C-PnUkGKalMcGzLE1uASGHtMN8SGbzrRkVNd&uniplatform=NZKPT 系统整体设计和一些实现可供参考
 
 # GitHub可用库
 https://github.com/google/visqol 谷歌的开源评分模型
