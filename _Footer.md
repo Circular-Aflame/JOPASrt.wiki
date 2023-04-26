@@ -3,6 +3,8 @@ https://easypronunciation.com/zh/japanese-kanji-to-romaji-converter 输入日语
 
 https://www.isuntone.com/ai.html 声通引擎的评测指标可以作为参考
 
+https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing OJAD除评分外词句声调等全标注功能，教科书单词检索等。
+
 # 语料数据库
 https://github.com/Kyubyong/css10 含有日语朗读书籍的数据
 
