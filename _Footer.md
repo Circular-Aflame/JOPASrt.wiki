@@ -25,3 +25,5 @@ https://github.com/google/visqol 谷歌的开源评分模型
 https://github.com/jameslyons/python_speech_features Python提取语音特征的MFCC算法库
 
 https://github.com/keonlee9420/PortaSpeech Python实现文本直接到语音
+
+https://github.com/tyiannak/pyAudioAnalysis/wiki 一个语音处理库，可以获取语音的处理后的特征值
