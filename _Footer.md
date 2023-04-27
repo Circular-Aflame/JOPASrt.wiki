@@ -7,6 +7,9 @@ https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing OJAD除评分外词句声调等�
 
 https://techcommunity.microsoft.com/t5/ai-cognitive-services-blog/speech-service-update-hierarchical-transformer-for-pronunciation/ba-p/3740866 微软的发音评估做法
 
+#语音识别模型系统：
+[Investigation of Modeling Units for Mandarin Speech Recognition Using Dfsmn-ctc-smbr](https://ieeexplore.ieee.org/document/8683859)
+
 # 语料数据库
 https://github.com/Kyubyong/css10 含有日语朗读书籍的数据
 
