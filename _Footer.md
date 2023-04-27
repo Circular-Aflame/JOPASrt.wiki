@@ -5,6 +5,8 @@ https://www.isuntone.com/ai.html 声通引擎的评测指标可以作为参考
 
 https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing OJAD除评分外词句声调等全标注功能，教科书单词检索等。
 
+https://techcommunity.microsoft.com/t5/ai-cognitive-services-blog/speech-service-update-hierarchical-transformer-for-pronunciation/ba-p/3740866 微软的发音评估做法
+
 # 语料数据库
 https://github.com/Kyubyong/css10 含有日语朗读书籍的数据
 
@@ -15,7 +17,11 @@ https://kns.cnki.net/kcms2/article/abstract?v=3uoqIhG8C475KOm_zrgu4lQARvep2SAk6n
 
 https://kns.cnki.net/kcms2/article/abstract?v=sUjTZS0WmEgMdb8g5QYDRP4dA8wYJlKjicwz4xaWbwArUXd7I_hGa36bd3O0R-bUyjeCy1bvZ6sdNm496dCXxSirtyz_KxpWAi1QHmDtLLKbyD2vl6ffF0pJKuL-C-PnUkGKalMcGzLE1uASGHtMN8SGbzrRkVNd&uniplatform=NZKPT 系统整体设计和一些实现可供参考
 
+https://arxiv.org/abs/2109.15166 PortaSpeech模型介绍，里面涉及melspectrogram的生成
+
 # GitHub可用库
 https://github.com/google/visqol 谷歌的开源评分模型
 
 https://github.com/jameslyons/python_speech_features Python提取语音特征的MFCC算法库
+
+https://github.com/keonlee9420/PortaSpeech Python实现文本直接到语音
